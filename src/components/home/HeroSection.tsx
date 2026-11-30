@@ -142,16 +142,16 @@ export default function HeroSection() {
                 <picture>
                   <source
                     type="image/avif"
-                    srcSet="/profilebrwn-224.avif 224w, /profilebrwn-448.avif 448w"
+                    srcSet="/profile-224.avif 224w, /profile-448.avif 448w"
                     sizes="(min-width: 640px) 112px, 96px"
                   />
                   <source
                     type="image/webp"
-                    srcSet="/profilebrwn-224.webp 224w, /profilebrwn-448.webp 448w"
+                    srcSet="/profile-224.webp 224w, /profile-448.webp 448w"
                     sizes="(min-width: 640px) 112px, 96px"
                   />
                   <img
-                    src="/profilebrwn-224.png"
+                    src={heroInfo.avatarUrl}
                     alt={heroInfo.name}
                     className="w-24 h-24 sm:w-28 sm:h-28 lg:w-28 lg:h-28 rounded-full object-cover shadow-sm"
                     style={{ border: "2px solid var(--border-color)" }}

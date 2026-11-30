@@ -20,7 +20,7 @@ export const heroInfo = {
   tagline: "Exploring, Building, Scaling...",
   roleSubtitle: "Software Developer × Product Development",
   location: "Indonesia",
-  avatarUrl: "/profilebrwn.png",
+  avatarUrl: "/profile.jpg",
 };
 
 // 2. Tautan kontak & sosial media khusus tampilan mobile (Let's Connect)
