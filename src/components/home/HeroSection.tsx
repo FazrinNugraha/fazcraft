@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowRight, Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Building2, Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import {
   heroInfo,
   ctaButtonsData,
@@ -217,13 +217,31 @@ export default function HeroSection() {
                   {heroInfo.roleSubtitle}
                 </p>
 
-                <div className="flex items-center gap-1.5 mt-0.5">
-                  <MapPin size={14} style={{ color: "var(--text-secondary)" }} aria-hidden="true" />
+                <div className="flex flex-wrap items-center gap-2 mt-0.5">
+                  <span className="inline-flex items-center gap-1.5">
+                    <MapPin size={14} style={{ color: "var(--text-secondary)" }} aria-hidden="true" />
+                    <span
+                      className="text-xs sm:text-sm font-medium"
+                      style={{ color: "var(--text-secondary)" }}
+                    >
+                      {heroInfo.location}
+                    </span>
+                  </span>
                   <span
-                    className="text-xs sm:text-sm font-medium"
+                    className="text-xs select-none opacity-50"
                     style={{ color: "var(--text-secondary)" }}
+                    aria-hidden="true"
                   >
-                    {heroInfo.location}
+                    •
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Building2 size={14} style={{ color: "var(--text-secondary)" }} aria-hidden="true" />
+                    <span
+                      className="text-xs sm:text-sm font-medium"
+                      style={{ color: "var(--text-secondary)" }}
+                    >
+                      {heroInfo.city}
+                    </span>
                   </span>
                 </div>
               </div>

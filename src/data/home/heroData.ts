@@ -17,9 +17,10 @@ export const heroInfo = {
   subHeadline:
     "Building software I’d actually want to use, from the **engineering to the product side**. Turning ideas into products that **people actually use**.",
   name: "Muhamad Fazrin Nugraha",
-  tagline: "Exploring, Building, Scaling...",
-  roleSubtitle: "Software Developer × Product Development",
+  tagline: "Exploring, Building, Shipping...",
+  roleSubtitle: "Software Developer | Product Development",
   location: "Indonesia",
+  city: "Jakarta",
   avatarUrl: "/profile.jpg",
 };
 
