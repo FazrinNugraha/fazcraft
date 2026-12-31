@@ -30,7 +30,7 @@ Up until now, I've been building web applications that use AI services via APIs.
 
 ## Technologies & Skills Being Developed
 
-<div class="journey-skills" data-skills="Machine Learning,Deep Learning,MLOps,AI Engineering,Neural Networks,Data Science"></div>
+<div class="experience-skills" data-skills="Machine Learning,Deep Learning,MLOps,AI Engineering,Neural Networks,Data Science"></div>
 
 ---
 

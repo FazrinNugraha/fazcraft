@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { resolveTone, toneClass, toneHex } from "../../../utils/tone";
 
-interface JourneyMarkdownLayoutProps {
+interface ExperienceMarkdownLayoutProps {
   frontmatter: {
     title: string;
     description?: string;
@@ -13,10 +13,10 @@ interface JourneyMarkdownLayoutProps {
   children: React.ReactNode;
 }
 
-export default function JourneyMarkdownLayout({
+export default function ExperienceMarkdownLayout({
   frontmatter,
   children,
-}: JourneyMarkdownLayoutProps) {
+}: ExperienceMarkdownLayoutProps) {
   const contentRef = useRef<HTMLDivElement>(null);
   const tone = resolveTone(frontmatter.accentColor);
   const accent = `var(--tone-${tone})`;
@@ -97,9 +97,9 @@ export default function JourneyMarkdownLayout({
 
       const items = ul.querySelectorAll(":scope > li");
       items.forEach((li) => {
-        if (!li.querySelector(".journey-marker")) {
+        if (!li.querySelector(".experience-marker")) {
           const marker = document.createElement("span");
-          marker.className = "journey-marker";
+          marker.className = "experience-marker";
           marker.style.color = accent;
           marker.style.marginTop = "0.375rem";
           marker.style.fontSize = "1.125rem";
@@ -177,7 +177,7 @@ export default function JourneyMarkdownLayout({
       return `https://img.shields.io/badge/${label}-${fallbackColor}.svg?style=for-the-badge`;
     };
 
-    const skillContainers = article.querySelectorAll(".journey-skills");
+    const skillContainers = article.querySelectorAll(".experience-skills");
     skillContainers.forEach((container) => {
       const skillsData = container.getAttribute("data-skills");
       const skills =
@@ -215,7 +215,7 @@ export default function JourneyMarkdownLayout({
         img.height = 28;
         img.loading = "lazy";
         img.decoding = "async";
-        img.className = "journey-badge-img";
+        img.className = "experience-badge-img";
 
         row.appendChild(marker);
         row.appendChild(img);
@@ -231,10 +231,10 @@ export default function JourneyMarkdownLayout({
       <section className="max-w-3xl mx-auto px-4 sm:px-6 pt-24 sm:pt-28 md:pt-32 pb-16 sm:pb-20 md:pb-24">
         {/* Back Button */}
         <a
-          href="/journey"
+          href="/experience"
           className="accent-hover-link inline-flex items-center gap-2 mb-8 text-sm font-medium transition-colors"
         >
-          <span aria-hidden="true">←</span> Back to Journey
+          <span aria-hidden="true">←</span> Back to Experience
         </a>
 
         {/* Header */}
@@ -279,7 +279,7 @@ export default function JourneyMarkdownLayout({
           style={{ borderTop: "1px solid var(--border-color)" }}
         >
           <div className="text-sm" style={{ color: "var(--text-muted)" }}>
-            Part of my development journey
+            Part of my development experience
           </div>
         </footer>
       </section>

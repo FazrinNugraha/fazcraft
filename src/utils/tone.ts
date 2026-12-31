@@ -16,8 +16,8 @@ const HEX_TO_TONE: Record<string, Tone> = {
   "#f97316": "orange",
 };
 
-/** Journey post `type` → tone. */
-const JOURNEY_TYPE_TO_TONE: Record<string, Tone> = {
+/** Experience post `type` → tone. */
+const EXPERIENCE_TYPE_TO_TONE: Record<string, Tone> = {
   LEARNING: "emerald",
   MILESTONE: "purple",
   ACHIEVEMENT: "blue",
@@ -28,8 +28,8 @@ export function resolveTone(accentColor?: string, fallback: Tone = "blue"): Tone
   return HEX_TO_TONE[accentColor.trim().toLowerCase()] ?? fallback;
 }
 
-export function toneFromJourneyType(type?: string): Tone {
-  return JOURNEY_TYPE_TO_TONE[type?.toUpperCase() ?? ""] ?? "blue";
+export function toneFromExperienceType(type?: string): Tone {
+  return EXPERIENCE_TYPE_TO_TONE[type?.toUpperCase() ?? ""] ?? "blue";
 }
 
 /** Class list for a tone, e.g. `toneClass("purple")` → "tone-purple". */

@@ -495,18 +495,18 @@ button {
   background-color: var(--tone, var(--border-color));
 }
 
-.journey-skill-pill {
+.experience-skill-pill {
   border: 1px solid var(--border-color);
   background-color: var(--bg-card);
   color: var(--text-primary);
 }
 
-.journey-skill-pill:hover {
+.experience-skill-pill:hover {
   border-color: var(--accent, var(--border-hover));
   color: var(--accent, var(--text-primary));
 }
 
-.journey-badge-img {
+.experience-badge-img {
   height: 28px;
   display: block;
   cursor: default;
@@ -514,7 +514,7 @@ button {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .journey-badge-img:hover {
+  .experience-badge-img:hover {
     transform: translateX(4px) scale(1.03);
     filter: brightness(1.15);
   }

@@ -25,7 +25,7 @@ export const highlights: Highlight[] = [
     description:
       "Accepted into ASAH program on the AI Engineer track. Continuing to elevate my AI development, MLOps, and scalable machine learning systems to industry standards.",
     tone: "purple",
-    url: "/journey/asah-ai-engineer-dicoding-goto",
+    url: "/experience/asah-ai-engineer-dicoding-goto",
   },
   {
     role: "AI Engineer",
@@ -34,7 +34,7 @@ export const highlights: Highlight[] = [
     description:
       "Got into Coding Camp 2026 powered by DBS Foundation and chose the AI Engineer track.",
     tone: "blue",
-    url: "/journey/dbs-coding-camp-ai-engineer",
+    url: "/experience/dbs-coding-camp-ai-engineer",
   },
   {
     role: "Frontend Engineer",
@@ -43,6 +43,6 @@ export const highlights: Highlight[] = [
     description:
       "My first hackathon — made it to Finalist Top 15 out of 150+ teams. Spent 24 hours building SocialCollateral AI as the Frontend Dev.",
     tone: "purple",
-    url: "/journey/hackathon-amaratha-finalist",
+    url: "/experience/hackathon-amaratha-finalist",
   },
 ];

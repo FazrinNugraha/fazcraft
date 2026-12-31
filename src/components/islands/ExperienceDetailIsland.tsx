@@ -1,8 +1,8 @@
 import React from "react";
 import AppShell from "../AppShell";
-import JourneyMarkdownLayout from "../pages/journey/JourneyMarkdownLayout";
+import ExperienceMarkdownLayout from "../pages/experience/ExperienceMarkdownLayout";
 
-export default function JourneyDetailIsland({
+export default function ExperienceDetailIsland({
   frontmatter,
   children,
 }: {
@@ -12,9 +12,9 @@ export default function JourneyDetailIsland({
   return (
     <AppShell>
       {frontmatter ? (
-        <JourneyMarkdownLayout frontmatter={frontmatter}>
+        <ExperienceMarkdownLayout frontmatter={frontmatter}>
           {children}
-        </JourneyMarkdownLayout>
+        </ExperienceMarkdownLayout>
       ) : null}
     </AppShell>
   );

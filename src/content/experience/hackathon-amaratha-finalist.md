@@ -22,7 +22,7 @@ As the frontend developer, I was responsible for building the user interface tha
 
 ## Technologies & Skills
 
-<div class="journey-skills" data-skills="React,TypeScript,Tailwind CSS,Chart.js,FastAPI,Google Gemini,Google Cloud Vision"></div>
+<div class="experience-skills" data-skills="React,TypeScript,Tailwind CSS,Chart.js,FastAPI,Google Gemini,Google Cloud Vision"></div>
 
 ---
 

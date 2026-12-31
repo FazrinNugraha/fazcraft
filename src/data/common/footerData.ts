@@ -60,7 +60,7 @@ export const footerData = {
         { label: "Home", url: "/" },
         { label: "Skills", url: "/skills" },
         { label: "Projects", url: "/projects" },
-        { label: "Journey", url: "/journey" },
+        { label: "Experience", url: "/experience" },
         { label: "Blog", url: "/blog" },
       ] as FooterLink[],
     },

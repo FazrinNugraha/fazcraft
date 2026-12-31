@@ -1,0 +1,18 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ExperienceIsland from "../components/islands/ExperienceIsland.tsx";
+
+const posts = await Astro.glob('../content/experience/*.md');
+
+const experiencePosts = posts.map(post => {
+    const slug = post.file.split('/').pop()?.split('.').shift() || '';
+    return {
+        slug,
+        ...post.frontmatter
+    };
+});
+---
+
+<Layout title="Experience | Fazrin Portfolio">
+    <ExperienceIsland client:idle experiencePosts={experiencePosts} />
+</Layout>

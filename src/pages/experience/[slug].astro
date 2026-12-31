@@ -1,9 +1,9 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import JourneyDetailIsland from "../../components/islands/JourneyDetailIsland.tsx";
+import ExperienceDetailIsland from "../../components/islands/ExperienceDetailIsland.tsx";
 
 export async function getStaticPaths() {
-    const posts = await Astro.glob('../../content/journey/*.md');
+    const posts = await Astro.glob('../../content/experience/*.md');
 
     return posts.map(post => {
         const slug = post.file.split('/').pop()?.split('.').shift() || '';
@@ -19,10 +19,10 @@ const { Content } = post;
 ---
 
 <Layout
-    title={post.frontmatter?.title ? `${post.frontmatter.title} | Fazrin Portfolio` : "Journey | Fazrin Portfolio"}
+    title={post.frontmatter?.title ? `${post.frontmatter.title} | Fazrin Portfolio` : "Experience | Fazrin Portfolio"}
     description={post.frontmatter?.description}
 >
-    <JourneyDetailIsland client:idle frontmatter={post.frontmatter}>
+    <ExperienceDetailIsland client:idle frontmatter={post.frontmatter}>
         <Content />
-    </JourneyDetailIsland>
+    </ExperienceDetailIsland>
 </Layout>

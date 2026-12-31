@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Capstone Project Coding Camp 2026"
 description: "A multimodal AI platform that helps Indonesian migrant worker candidates screen overseas job offers before trusting risky recruitment claims."
 summary: "Built Emigria as a Coding Camp 2026 capstone project powered by DBS Foundation. As an AI Engineer, I focused on AI model development for job offer fraud detection, combining structured data extraction, TensorFlow-based classification, PMI-specific red flag analysis, and explainable risk reports."
@@ -45,7 +45,7 @@ My work focused on making the model useful in a real safety product, not only ac
 
 ## Technologies & Skills
 
-<div class="journey-skills" data-skills="AI Engineering,Machine Learning,TensorFlow,Neural Networks,Google Gemini,FastAPI,Fraud Detection"></div>
+<div class="experience-skills" data-skills="AI Engineering,Machine Learning,TensorFlow,Neural Networks,Google Gemini,FastAPI,Fraud Detection"></div>
 
 ---
 

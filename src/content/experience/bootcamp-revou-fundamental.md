@@ -22,7 +22,7 @@ This bootcamp was crucial because it gave me the fundamentals I needed. I learne
 
 ## Technologies & Skills
 
-<div class="journey-skills" data-skills="HTML,CSS,Java Script,Git,Responsive Design"></div>
+<div class="experience-skills" data-skills="HTML,CSS,Java Script,Git,Responsive Design"></div>
 
 ---
 

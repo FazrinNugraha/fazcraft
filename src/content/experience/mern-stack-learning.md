@@ -22,7 +22,7 @@ This was my first real full-stack project, and it changed everything. I went fro
 
 ## Technologies & Skills
 
-<div class="journey-skills" data-skills="MongoDB,Express,React,Node.js"></div>
+<div class="experience-skills" data-skills="MongoDB,Express,React,Node.js"></div>
 
 ---
 

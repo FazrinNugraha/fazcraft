@@ -1,7 +1,7 @@
 import React from "react";
-import { toneFromJourneyType, type Tone } from "../../utils/tone";
+import { toneFromExperienceType, type Tone } from "../../utils/tone";
 
-interface JourneyPost {
+interface ExperiencePost {
   slug: string;
   title: string;
   description?: string;
@@ -12,8 +12,8 @@ interface JourneyPost {
   skills: string[];
 }
 
-interface JourneyPageProps {
-  journeyPosts?: JourneyPost[];
+interface ExperiencePageProps {
+  experiencePosts?: ExperiencePost[];
 }
 
 // Define the desired display order by slug
@@ -26,10 +26,10 @@ const slugOrder = [
   "asah-ai-engineer-dicoding-goto",
 ];
 
-export default function JourneyPage({ journeyPosts }: JourneyPageProps) {
+export default function ExperiencePage({ experiencePosts }: ExperiencePageProps) {
   // Sort posts by the predefined order using non-mutating toSorted()
-  const sortedPosts = journeyPosts
-    ? journeyPosts.toSorted((a, b) => {
+  const sortedPosts = experiencePosts
+    ? experiencePosts.toSorted((a, b) => {
         const indexA = slugOrder.indexOf(a.slug);
         const indexB = slugOrder.indexOf(b.slug);
         return (indexA === -1 ? 999 : indexA) - (indexB === -1 ? 999 : indexB);
@@ -38,13 +38,13 @@ export default function JourneyPage({ journeyPosts }: JourneyPageProps) {
 
   return (
     <div className="min-h-screen">
-      {/* Journey Timeline */}
+      {/* Experience Timeline */}
       <section className="max-w-4xl mx-auto px-4 sm:px-5 md:px-6 pt-24 sm:pt-28 md:pt-32 pb-16 sm:pb-20 md:pb-24">
         <h1
           className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-center"
           style={{ color: "var(--text-primary)" }}
         >
-          Journey
+          Experience
         </h1>
         <p
           className="mb-16 max-w-3xl mx-auto text-center text-lg"
@@ -65,7 +65,7 @@ export default function JourneyPage({ journeyPosts }: JourneyPageProps) {
 
           <div className="space-y-6">
             {sortedPosts.map((item, index) => {
-              const tone: Tone = toneFromJourneyType(item.type);
+              const tone: Tone = toneFromExperienceType(item.type);
 
               return (
                 <div
@@ -134,7 +134,7 @@ export default function JourneyPage({ journeyPosts }: JourneyPageProps) {
                           {item.skills.map((skill, skillIndex) => (
                             <span
                               key={skillIndex}
-                              className="journey-skill-pill text-xs px-3 py-1.5 rounded transition-colors duration-200 cursor-default"
+                              className="experience-skill-pill text-xs px-3 py-1.5 rounded transition-colors duration-200 cursor-default"
                             >
                               {skill}
                             </span>
@@ -145,7 +145,7 @@ export default function JourneyPage({ journeyPosts }: JourneyPageProps) {
 
                     {/* Read More Link */}
                     <a
-                      href={`/journey/${item.slug}`}
+                      href={`/experience/${item.slug}`}
                       className="tone-text inline-flex items-center gap-1.5 group/link relative overflow-hidden text-sm font-medium"
                     >
                       <span className="relative">

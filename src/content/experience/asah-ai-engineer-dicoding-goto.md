@@ -35,7 +35,7 @@ Rather than learning from scratch, my journey in ASAH focuses on sharpening and 
 
 ## Technologies & Skills Being Developed
 
-<div class="journey-skills" data-skills="Machine Learning,Deep Learning,MLOps,AI Engineering,Model Optimization,Python"></div>
+<div class="experience-skills" data-skills="Machine Learning,Deep Learning,MLOps,AI Engineering,Model Optimization,Python"></div>
 
 ---
 

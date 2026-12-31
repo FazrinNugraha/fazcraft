@@ -4,21 +4,21 @@ import AppShell from "./AppShell";
 // Direct component imports to allow full static HTML pre-rendering (SSG) in Astro
 import HomePage from "./pages/HomePage";
 import Projects from "./projects";
-import JourneyPage from "./pages/JourneyPage";
+import ExperiencePage from "./pages/ExperiencePage";
 import BlogPage from "./pages/BlogPage";
 import Skills from "./pages/Skills";
 import Contact from "./pages/Contact";
 
 // Markdown layouts
 import BlogMarkdownLayout from "./pages/blog/BlogMarkdownLayout";
-import JourneyMarkdownLayout from "./pages/journey/JourneyMarkdownLayout";
+import ExperienceMarkdownLayout from "./pages/experience/ExperienceMarkdownLayout";
 import CaseStudyMarkdownLayout from "./pages/case-study/CaseStudyMarkdownLayout";
 
 type PageType =
   | "home"
   | "projects"
-  | "journey"
-  | "journey_detail"
+  | "experience"
+  | "experience_detail"
   | "case_study_detail"
   | "skills"
   | "contact"
@@ -30,9 +30,9 @@ interface AppWrapperProps {
   children?: React.ReactNode;
   blogPosts?: any[];
   blogFrontmatter?: any;
-  journeyFrontmatter?: any;
+  experienceFrontmatter?: any;
   caseStudyFrontmatter?: any;
-  journeyPosts?: any[];
+  experiencePosts?: any[];
 }
 
 export default function AppWrapper({
@@ -40,9 +40,9 @@ export default function AppWrapper({
   children,
   blogPosts,
   blogFrontmatter,
-  journeyFrontmatter,
+  experienceFrontmatter,
   caseStudyFrontmatter,
-  journeyPosts,
+  experiencePosts,
 }: AppWrapperProps) {
   return (
     <AppShell showFooter={page === "home"}>
@@ -55,12 +55,12 @@ export default function AppWrapper({
             {children}
           </BlogMarkdownLayout>
         ) : null)}
-      {page === "journey" && <JourneyPage journeyPosts={journeyPosts} />}
-      {page === "journey_detail" &&
-        (journeyFrontmatter ? (
-          <JourneyMarkdownLayout frontmatter={journeyFrontmatter}>
+      {page === "experience" && <ExperiencePage experiencePosts={experiencePosts} />}
+      {page === "experience_detail" &&
+        (experienceFrontmatter ? (
+          <ExperienceMarkdownLayout frontmatter={experienceFrontmatter}>
             {children}
-          </JourneyMarkdownLayout>
+          </ExperienceMarkdownLayout>
         ) : null)}
       {page === "case_study_detail" &&
         (caseStudyFrontmatter ? (
