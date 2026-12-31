@@ -26,41 +26,6 @@ export default function ExperienceMarkdownLayout({
 
     const article = contentRef.current;
 
-    // Style h2 headings with dynamic sequential numbering (01, 02, etc.)
-    const headings = article.querySelectorAll("h2");
-    headings.forEach((h2, index) => {
-      h2.style.fontSize = "1.5rem";
-      h2.style.fontWeight = "700";
-      h2.style.marginBottom = "1.25rem";
-      h2.style.paddingLeft = "0";
-      h2.style.borderLeft = "none";
-      h2.style.color = "var(--text-primary)";
-
-      const existingSlash = h2.querySelector(".heading-prefix");
-      if (existingSlash) existingSlash.remove();
-      const existingNumber = h2.querySelector(".heading-number");
-      if (existingNumber) existingNumber.remove();
-
-      const numSpan = document.createElement("span");
-      numSpan.className = "heading-number";
-      numSpan.style.color = accent;
-      numSpan.style.marginRight = "0.75rem";
-      numSpan.style.fontFamily = "var(--font-mono, monospace)";
-      numSpan.style.fontWeight = "500";
-      numSpan.style.opacity = "0.85";
-      numSpan.textContent = String(index + 1).padStart(2, "0");
-      h2.insertBefore(numSpan, h2.firstChild);
-    });
-
-    const paragraphs = article.querySelectorAll("p");
-    paragraphs.forEach((p) => {
-      p.style.fontSize = "clamp(1rem, 2vw, 1.125rem)";
-      p.style.lineHeight = "1.75";
-      p.style.textAlign = "justify";
-      p.style.color = "var(--text-secondary)";
-      p.style.marginBottom = "0";
-    });
-
     const hrs = article.querySelectorAll("hr");
     hrs.forEach((hr) => {
       hr.style.border = "none";
@@ -238,8 +203,8 @@ export default function ExperienceMarkdownLayout({
         </a>
 
         {/* Header */}
-        <header className="mb-14">
-          <div className="flex items-center gap-3 mb-4">
+        <header className="mb-8 border-b border-[var(--border-color)] pb-6 sm:mb-10 sm:pb-8">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-4">
             <span
               className="text-xs font-medium uppercase tracking-wider"
               style={{ color: "var(--text-secondary)" }}
@@ -253,14 +218,14 @@ export default function ExperienceMarkdownLayout({
             </span>
           </div>
           <h1
-            className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 leading-tight"
+            className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 leading-tight text-balance"
             style={{ color: "var(--text-primary)" }}
           >
             {frontmatter.title}
           </h1>
           {frontmatter.description && (
             <p
-              className="text-lg md:text-xl leading-relaxed"
+              className="text-base sm:text-lg leading-relaxed"
               style={{ color: "var(--text-secondary)" }}
             >
               {frontmatter.description}
@@ -269,7 +234,7 @@ export default function ExperienceMarkdownLayout({
         </header>
 
         {/* Article Content */}
-        <article ref={contentRef}>
+        <article className="experience-article" ref={contentRef}>
           {children}
         </article>
 

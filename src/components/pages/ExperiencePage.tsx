@@ -24,6 +24,7 @@ const slugOrder = [
   "dbs-coding-camp-ai-engineer",
   "capstone-emigria",
   "asah-ai-engineer-dicoding-goto",
+  "capstone-mumtaz",
 ];
 
 export default function ExperiencePage({ experiencePosts }: ExperiencePageProps) {

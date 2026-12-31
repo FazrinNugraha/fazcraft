@@ -729,3 +729,36 @@ dialog::backdrop {
     padding-bottom: max(0px, env(safe-area-inset-bottom));
   }
 }
+
+/* Experience detail typography applies before the React island hydrates. */
+.experience-article {
+  max-width: 68ch;
+  overflow-wrap: break-word;
+  color: var(--text-secondary);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.experience-article h2 {
+  margin-block: clamp(2rem, 5vw, 3rem) 0.625rem;
+  color: var(--text-primary);
+  font-size: clamp(1.25rem, 1.05rem + 0.9vw, 1.625rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.experience-article h2:first-child,
+.experience-article hr + h2 {
+  margin-block-start: 0;
+}
+
+.experience-article p + p {
+  margin-block-start: 1rem;
+}
+
+.experience-article p a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
