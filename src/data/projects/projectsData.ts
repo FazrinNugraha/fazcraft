@@ -35,7 +35,7 @@ export const projects: Project[] = [
     status: "FEATURED",
     statusTone: "purple",
     description:
-      "Mumtaz Intelligence Academic and Operation Management System grew out of our Asah led by Dicoding capstone partnership with Bimbel Mumtaz Sampit, a small tutoring business. We digitized its workflow around a single lesson record. A custom machine learning model screens submissions for anomalies, and approved sessions drive student billing and tutor pay calculations based on grade level and lesson duration. Parents can track learning progress and payments, while staff spend less time compiling monthly reports ",
+      "Mumtaz Intelligence Academic and Operation Management System is our Asah led by Dicoding capstone for Bimbel Mumtaz Sampit. The center’s owner, tutors, and parents now use it in production. When a tutor logs a lesson, the system uses machine learning and scheduling rules to flag duplicate entries and overlapping sessions for review. Approved records determine tuition and tutor pay based on grade level and lesson duration. Parents can track their child’s learning progress and payment status through the portal.",
     tech: [
       "TypeScript",
       "Express.js",
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     status: "COMPLETED",
     statusTone: "emerald",
     description:
-      "This project includes a company profile website and a Finance Operations Dashboard for Agungjaya Aluminium, an aluminium fabrication business. The website showcases products, services, and completed projects, while the dashboard simplifies daily financial management using Google Sheets. It automatically extracts data from PDF invoices, tracks client payments and expenses, and displays live revenue and profit. An AI assistant answers questions using real-time business data, with monthly PDF and Excel report exports.",
+      "Built a company website and a Finance Operations Dashboard for Agungjaya Aluminium, an aluminium fabrication business. Both are live, and the owner uses the dashboard to manage daily finances. The website showcases products, services, and completed projects. The dashboard extracts data from PDF invoices, tracks payments and expenses in Google Sheets, and shows revenue and profit in real time. An AI assistant answers questions about the figures, and the owner can export monthly reports in PDF or Excel format.",
     tech: [
       "React",
       "TypeScript",
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     status: "COMPLETED",
     statusTone: "emerald",
     description:
-      "This project is a document generator for Agungjaya Aluminium, an aluminium fabrication business. It replaces a manual workflow with a single tool for creating invoices and price quotations. Staff can turn an approved quotation into an invoice, enter an agreed subtotal for bundled orders, and export documents as PDFs to share with clients. Exports are saved in a 30-day history, making it easy to reopen past work, reuse order details, and prepare follow-up documents without entering the same information twice.",
+      "Built a document generator for Agungjaya Aluminium, an aluminium fabrication business. The tool is live, and the owner uses it for day-to-day quotations and invoicing. Staff can convert an approved quotation into an invoice, enter the agreed subtotal for a bundled order, and export either document as a PDF to share with clients. The tool keeps exported documents for 30 days, so staff can reopen past orders and reuse their details when preparing follow-up documents.",
     tech: [
       "React",
       "TypeScript",
